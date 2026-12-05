@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-04 05:04",
+    "generated_at": "2026-12-05 13:09",
     "euroleague_round": 15,
     "standings": {
         "EuroLeague": [
@@ -8,17 +8,17 @@
                 "team": "Olympiacos Piraeus",
                 "code": "OLY",
                 "crest": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-                "played": 14,
-                "won": 11,
+                "played": 15,
+                "won": 12,
                 "lost": 3,
-                "win_pct": "78.6%",
-                "pts_for": 1226,
-                "pts_against": 1110,
-                "diff": 116,
-                "home_record": "5-2",
+                "win_pct": "80%",
+                "pts_for": 1323,
+                "pts_against": 1191,
+                "diff": 132,
+                "home_record": "6-2",
                 "away_record": "6-1",
                 "last5_form": [
-                    "L",
+                    "W",
                     "W",
                     "W",
                     "W",
@@ -28,6 +28,29 @@
             },
             {
                 "rank": 2,
+                "team": "Panathinaikos AKTOR Athens",
+                "code": "PAN",
+                "crest": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
+                "played": 15,
+                "won": 11,
+                "lost": 4,
+                "win_pct": "73.3%",
+                "pts_for": 1272,
+                "pts_against": 1163,
+                "diff": 109,
+                "home_record": "6-2",
+                "away_record": "5-2",
+                "last5_form": [
+                    "L",
+                    "L",
+                    "W",
+                    "W",
+                    "W"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 3,
                 "team": "Valencia Basket",
                 "code": "PAM",
                 "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
@@ -45,29 +68,6 @@
                     "W",
                     "W",
                     "L",
-                    "W"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 3,
-                "team": "Panathinaikos AKTOR Athens",
-                "code": "PAN",
-                "crest": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
-                "played": 14,
-                "won": 10,
-                "lost": 4,
-                "win_pct": "71.4%",
-                "pts_for": 1188,
-                "pts_against": 1091,
-                "diff": 97,
-                "home_record": "6-2",
-                "away_record": "4-2",
-                "last5_form": [
-                    "W",
-                    "L",
-                    "L",
-                    "W",
                     "W"
                 ],
                 "is_bayern": false
@@ -100,21 +100,21 @@
                 "team": "Dubai Basketball",
                 "code": "DUB",
                 "crest": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
-                "played": 14,
-                "won": 9,
+                "played": 15,
+                "won": 10,
                 "lost": 5,
-                "win_pct": "64.3%",
-                "pts_for": 1183,
-                "pts_against": 1175,
-                "diff": 8,
+                "win_pct": "66.7%",
+                "pts_for": 1292,
+                "pts_against": 1265,
+                "diff": 27,
                 "home_record": "4-3",
-                "away_record": "5-2",
+                "away_record": "6-2",
                 "last5_form": [
-                    "W",
                     "L",
                     "W",
                     "W",
-                    "L"
+                    "L",
+                    "W"
                 ],
                 "is_bayern": false
             },
@@ -189,29 +189,6 @@
             },
             {
                 "rank": 9,
-                "team": "Zalgiris Kaunas",
-                "code": "ZAL",
-                "crest": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
-                "played": 14,
-                "won": 8,
-                "lost": 6,
-                "win_pct": "57.1%",
-                "pts_for": 1208,
-                "pts_against": 1202,
-                "diff": 6,
-                "home_record": "3-3",
-                "away_record": "5-3",
-                "last5_form": [
-                    "W",
-                    "W",
-                    "W",
-                    "L",
-                    "L"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 10,
                 "team": "Crvena Zvezda Meridianbet Belgrade",
                 "code": "RED",
                 "crest": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
@@ -234,7 +211,7 @@
                 "is_bayern": false
             },
             {
-                "rank": 11,
+                "rank": 10,
                 "team": "FC Barcelona",
                 "code": "BAR",
                 "crest": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
@@ -250,6 +227,29 @@
                 "last5_form": [
                     "W",
                     "L",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 11,
+                "team": "Zalgiris Kaunas",
+                "code": "ZAL",
+                "crest": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
+                "played": 15,
+                "won": 8,
+                "lost": 7,
+                "win_pct": "53.3%",
+                "pts_for": 1298,
+                "pts_against": 1311,
+                "diff": -13,
+                "home_record": "3-4",
+                "away_record": "5-3",
+                "last5_form": [
+                    "W",
+                    "W",
                     "L",
                     "L",
                     "L"
@@ -281,29 +281,6 @@
             },
             {
                 "rank": 13,
-                "team": "Besiktas Fuzul Istanbul",
-                "code": "BES",
-                "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-                "played": 14,
-                "won": 6,
-                "lost": 8,
-                "win_pct": "42.9%",
-                "pts_for": 1208,
-                "pts_against": 1244,
-                "diff": -36,
-                "home_record": "2-5",
-                "away_record": "4-3",
-                "last5_form": [
-                    "L",
-                    "W",
-                    "W",
-                    "L",
-                    "L"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 14,
                 "team": "Anadolu Efes Istanbul",
                 "code": "IST",
                 "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
@@ -326,7 +303,7 @@
                 "is_bayern": false
             },
             {
-                "rank": 15,
+                "rank": 14,
                 "team": "Virtus Bologna",
                 "code": "VIR",
                 "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
@@ -344,6 +321,29 @@
                     "W",
                     "L",
                     "W",
+                    "L"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 15,
+                "team": "Besiktas Fuzul Istanbul",
+                "code": "BES",
+                "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+                "played": 15,
+                "won": 6,
+                "lost": 9,
+                "win_pct": "40%",
+                "pts_for": 1280,
+                "pts_against": 1328,
+                "diff": -48,
+                "home_record": "2-6",
+                "away_record": "4-3",
+                "last5_form": [
+                    "W",
+                    "W",
+                    "L",
+                    "L",
                     "L"
                 ],
                 "is_bayern": false
@@ -373,29 +373,6 @@
             },
             {
                 "rank": 17,
-                "team": "LDLC ASVEL Villeurbanne",
-                "code": "ASV",
-                "crest": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
-                "played": 14,
-                "won": 4,
-                "lost": 10,
-                "win_pct": "28.6%",
-                "pts_for": 1227,
-                "pts_against": 1342,
-                "diff": -115,
-                "home_record": "3-5",
-                "away_record": "1-5",
-                "last5_form": [
-                    "L",
-                    "L",
-                    "L",
-                    "L",
-                    "L"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 18,
                 "team": "FC Bayern Munich",
                 "code": "MUN",
                 "crest": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
@@ -418,7 +395,7 @@
                 "is_bayern": true
             },
             {
-                "rank": 19,
+                "rank": 18,
                 "team": "Maccabi Rapyd Tel Aviv",
                 "code": "TEL",
                 "crest": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
@@ -436,6 +413,29 @@
                     "L",
                     "L",
                     "W",
+                    "L"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 19,
+                "team": "LDLC ASVEL Villeurbanne",
+                "code": "ASV",
+                "crest": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
+                "played": 15,
+                "won": 4,
+                "lost": 11,
+                "win_pct": "26.7%",
+                "pts_for": 1308,
+                "pts_against": 1439,
+                "diff": -131,
+                "home_record": "3-5",
+                "away_record": "1-6",
+                "last5_form": [
+                    "L",
+                    "L",
+                    "L",
+                    "L",
                     "L"
                 ],
                 "is_bayern": false
