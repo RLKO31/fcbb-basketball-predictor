@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-06T13:07:34.667864",
+    "last_sync": "2026-12-07T14:57:19.183564",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -303,6 +303,19 @@
             "away_score": 87,
             "played": true,
             "source": "euroleague_api"
+        },
+        "bbl_2627_md12": {
+            "match_id": "bbl_2627_md12",
+            "competition": "BBL",
+            "round": "BBL Matchday 11",
+            "date": "2026-12-06",
+            "home_team": "FC Bayern M\u00fcnchen",
+            "away_team": "Telekom Baskets Bonn",
+            "venue": "BMW Park M\u00fcnchen",
+            "home_score": 78,
+            "away_score": 72,
+            "played": true,
+            "source": "easycredit_bbl_web"
         }
     }
 }
