@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-07 14:57",
+    "generated_at": "2026-12-08 15:19",
     "euroleague_round": 15,
     "standings": {
         "EuroLeague": [
@@ -467,7 +467,7 @@
         "BBL": [
             {
                 "rank": 1,
-                "team": "FC Bayern M\u00fcnchen Basketball",
+                "team": "FC Bayern Basketball",
                 "team_id": "486",
                 "tlc": "FCB",
                 "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/486",
@@ -611,23 +611,23 @@
             },
             {
                 "rank": 7,
-                "team": "ALBA BERLIN",
-                "team_id": "413",
-                "tlc": "BER",
-                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/413",
+                "team": "BMA365 Bamberg Baskets",
+                "team_id": "420",
+                "tlc": "BAM",
+                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/420",
                 "played": 11,
                 "won": 6,
                 "lost": 5,
                 "table_pts": "12:10",
                 "win_pct": "54.5%",
-                "pts_for": 943,
-                "pts_against": 940,
-                "diff": 3,
-                "streak": "W1",
+                "pts_for": 953,
+                "pts_against": 930,
+                "diff": 23,
+                "streak": "W2",
                 "last5_form": [
                     "W",
                     "L",
-                    "L",
+                    "W",
                     "L",
                     "W"
                 ],
@@ -659,25 +659,25 @@
             },
             {
                 "rank": 9,
-                "team": "BMA365 Bamberg Baskets",
-                "team_id": "420",
-                "tlc": "BAM",
-                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/420",
-                "played": 10,
-                "won": 5,
+                "team": "ALBA BERLIN",
+                "team_id": "413",
+                "tlc": "BER",
+                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/413",
+                "played": 11,
+                "won": 6,
                 "lost": 5,
-                "table_pts": "10:10",
-                "win_pct": "50.0%",
-                "pts_for": 848,
-                "pts_against": 846,
-                "diff": 2,
+                "table_pts": "12:10",
+                "win_pct": "54.5%",
+                "pts_for": 943,
+                "pts_against": 940,
+                "diff": 3,
                 "streak": "W1",
                 "last5_form": [
-                    "L",
                     "W",
                     "L",
-                    "W",
-                    "L"
+                    "L",
+                    "L",
+                    "W"
                 ],
                 "is_bayern": false
             },
@@ -707,30 +707,6 @@
             },
             {
                 "rank": 11,
-                "team": "ratiopharm ulm",
-                "team_id": "418",
-                "tlc": "ULM",
-                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/418",
-                "played": 10,
-                "won": 4,
-                "lost": 6,
-                "table_pts": "8:12",
-                "win_pct": "40.0%",
-                "pts_for": 829,
-                "pts_against": 858,
-                "diff": -29,
-                "streak": "L1",
-                "last5_form": [
-                    "L",
-                    "L",
-                    "L",
-                    "W",
-                    "W"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 12,
                 "team": "EWE Baskets Oldenburg",
                 "team_id": "430",
                 "tlc": "OLD",
@@ -754,7 +730,7 @@
                 "is_bayern": false
             },
             {
-                "rank": 13,
+                "rank": 12,
                 "team": "Veolia Towers Hamburg",
                 "team_id": "554",
                 "tlc": "HAM",
@@ -778,7 +754,7 @@
                 "is_bayern": false
             },
             {
-                "rank": 14,
+                "rank": 13,
                 "team": "Fitness First W\u00fcrzburg Baskets",
                 "team_id": "540",
                 "tlc": "WUE",
@@ -797,6 +773,30 @@
                     "W",
                     "L",
                     "W",
+                    "W"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 14,
+                "team": "ratiopharm ulm",
+                "team_id": "418",
+                "tlc": "ULM",
+                "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/418",
+                "played": 11,
+                "won": 4,
+                "lost": 7,
+                "table_pts": "8:14",
+                "win_pct": "36.4%",
+                "pts_for": 913,
+                "pts_against": 963,
+                "diff": -50,
+                "streak": "L2",
+                "last5_form": [
+                    "L",
+                    "L",
+                    "L",
+                    "L",
                     "W"
                 ],
                 "is_bayern": false
