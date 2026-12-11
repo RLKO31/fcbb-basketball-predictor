@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-10T19:25:55.957526",
+    "last_sync": "2026-12-11T20:39:12.513059",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -316,6 +316,18 @@
             "away_score": 72,
             "played": true,
             "source": "easycredit_bbl_web"
+        },
+        "el_2627_rd16": {
+            "match_id": "el_2627_rd16",
+            "competition": "EuroLeague",
+            "round": "EuroLeague Round 16",
+            "date": "2026-12-10",
+            "home_team": "Armani Olimpia Milan",
+            "away_team": "Fc Bayern Munich",
+            "home_score": 81,
+            "away_score": 66,
+            "played": true,
+            "source": "euroleague_api"
         }
     }
 }
