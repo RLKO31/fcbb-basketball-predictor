@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-11 20:39",
+    "generated_at": "2026-12-12 19:26",
     "euroleague_round": 16,
     "standings": {
         "EuroLeague": [
@@ -8,21 +8,21 @@
                 "team": "Olympiacos Piraeus",
                 "code": "OLY",
                 "crest": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-                "played": 15,
+                "played": 16,
                 "won": 12,
-                "lost": 3,
-                "win_pct": "80%",
-                "pts_for": 1323,
-                "pts_against": 1191,
-                "diff": 132,
+                "lost": 4,
+                "win_pct": "75%",
+                "pts_for": 1399,
+                "pts_against": 1274,
+                "diff": 125,
                 "home_record": "6-2",
-                "away_record": "6-1",
+                "away_record": "6-2",
                 "last5_form": [
                     "W",
                     "W",
                     "W",
                     "W",
-                    "W"
+                    "L"
                 ],
                 "is_bayern": false
             },
@@ -31,18 +31,18 @@
                 "team": "Panathinaikos AKTOR Athens",
                 "code": "PAN",
                 "crest": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
-                "played": 15,
-                "won": 11,
+                "played": 16,
+                "won": 12,
                 "lost": 4,
-                "win_pct": "73.3%",
-                "pts_for": 1272,
-                "pts_against": 1163,
-                "diff": 109,
-                "home_record": "6-2",
+                "win_pct": "75%",
+                "pts_for": 1355,
+                "pts_against": 1239,
+                "diff": 116,
+                "home_record": "7-2",
                 "away_record": "5-2",
                 "last5_form": [
                     "L",
-                    "L",
+                    "W",
                     "W",
                     "W",
                     "W"
@@ -120,6 +120,29 @@
             },
             {
                 "rank": 6,
+                "team": "Partizan Mozzart Bet Belgrade",
+                "code": "PAR",
+                "crest": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
+                "played": 16,
+                "won": 10,
+                "lost": 6,
+                "win_pct": "62.5%",
+                "pts_for": 1261,
+                "pts_against": 1231,
+                "diff": 30,
+                "home_record": "6-2",
+                "away_record": "4-4",
+                "last5_form": [
+                    "L",
+                    "W",
+                    "W",
+                    "W",
+                    "W"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 7,
                 "team": "Paris Basketball",
                 "code": "PRS",
                 "crest": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
@@ -135,29 +158,6 @@
                 "last5_form": [
                     "W",
                     "W",
-                    "W",
-                    "W",
-                    "W"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 7,
-                "team": "Partizan Mozzart Bet Belgrade",
-                "code": "PAR",
-                "crest": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
-                "played": 15,
-                "won": 9,
-                "lost": 6,
-                "win_pct": "60%",
-                "pts_for": 1178,
-                "pts_against": 1155,
-                "diff": 23,
-                "home_record": "5-2",
-                "away_record": "4-4",
-                "last5_form": [
-                    "W",
-                    "L",
                     "W",
                     "W",
                     "W"
@@ -212,29 +212,6 @@
             },
             {
                 "rank": 10,
-                "team": "FC Barcelona",
-                "code": "BAR",
-                "crest": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
-                "played": 15,
-                "won": 8,
-                "lost": 7,
-                "win_pct": "53.3%",
-                "pts_for": 1303,
-                "pts_against": 1294,
-                "diff": 9,
-                "home_record": "3-5",
-                "away_record": "5-2",
-                "last5_form": [
-                    "W",
-                    "L",
-                    "L",
-                    "L",
-                    "L"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 11,
                 "team": "Hapoel IBI Tel Aviv",
                 "code": "HTA",
                 "crest": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
@@ -253,6 +230,29 @@
                     "L",
                     "L",
                     "W"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 11,
+                "team": "FC Barcelona",
+                "code": "BAR",
+                "crest": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
+                "played": 16,
+                "won": 8,
+                "lost": 8,
+                "win_pct": "50%",
+                "pts_for": 1379,
+                "pts_against": 1377,
+                "diff": 2,
+                "home_record": "3-5",
+                "away_record": "5-3",
+                "last5_form": [
+                    "L",
+                    "L",
+                    "L",
+                    "L",
+                    "L"
                 ],
                 "is_bayern": false
             },
@@ -284,21 +284,21 @@
                 "team": "Virtus Bologna",
                 "code": "VIR",
                 "crest": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
-                "played": 15,
-                "won": 6,
+                "played": 16,
+                "won": 7,
                 "lost": 9,
-                "win_pct": "40%",
-                "pts_for": 1309,
-                "pts_against": 1342,
-                "diff": -33,
-                "home_record": "3-4",
+                "win_pct": "43.8%",
+                "pts_for": 1409,
+                "pts_against": 1429,
+                "diff": -20,
+                "home_record": "4-4",
                 "away_record": "3-5",
                 "last5_form": [
-                    "L",
                     "W",
                     "L",
                     "W",
-                    "L"
+                    "L",
+                    "W"
                 ],
                 "is_bayern": false
             },
@@ -373,29 +373,6 @@
             },
             {
                 "rank": 17,
-                "team": "Maccabi Rapyd Tel Aviv",
-                "code": "TEL",
-                "crest": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
-                "played": 15,
-                "won": 4,
-                "lost": 11,
-                "win_pct": "26.7%",
-                "pts_for": 1234,
-                "pts_against": 1343,
-                "diff": -109,
-                "home_record": "2-5",
-                "away_record": "2-6",
-                "last5_form": [
-                    "W",
-                    "L",
-                    "L",
-                    "W",
-                    "L"
-                ],
-                "is_bayern": false
-            },
-            {
-                "rank": 18,
                 "team": "FC Bayern Munich",
                 "code": "MUN",
                 "crest": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
@@ -418,7 +395,7 @@
                 "is_bayern": true
             },
             {
-                "rank": 19,
+                "rank": 18,
                 "team": "Kosner Baskonia Vitoria-Gasteiz",
                 "code": "BAS",
                 "crest": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
@@ -437,6 +414,29 @@
                     "W",
                     "W",
                     "W"
+                ],
+                "is_bayern": false
+            },
+            {
+                "rank": 19,
+                "team": "Maccabi Rapyd Tel Aviv",
+                "code": "TEL",
+                "crest": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
+                "played": 16,
+                "won": 4,
+                "lost": 12,
+                "win_pct": "25%",
+                "pts_for": 1321,
+                "pts_against": 1443,
+                "diff": -122,
+                "home_record": "2-5",
+                "away_record": "2-7",
+                "last5_form": [
+                    "L",
+                    "L",
+                    "W",
+                    "L",
+                    "L"
                 ],
                 "is_bayern": false
             },
