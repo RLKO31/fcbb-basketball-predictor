@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-16 00:09",
+    "generated_at": "2026-12-16 15:14",
     "euroleague_round": 17,
     "standings": {
         "EuroLeague": [
@@ -16,13 +16,13 @@
                 "pts_against": 1338,
                 "diff": 132,
                 "home_record": "6-2",
-                "away_record": "6-2",
+                "away_record": "7-2",
                 "last5_form": [
                     "W",
                     "W",
                     "W",
-                    "W",
-                    "L"
+                    "L",
+                    "W"
                 ],
                 "is_bayern": false
             },
@@ -153,14 +153,14 @@
                 "pts_for": 1487,
                 "pts_against": 1499,
                 "diff": -12,
-                "home_record": "4-4",
+                "home_record": "4-5",
                 "away_record": "6-2",
                 "last5_form": [
                     "W",
                     "W",
                     "W",
                     "W",
-                    "W"
+                    "L"
                 ],
                 "is_bayern": false
             },
@@ -199,13 +199,13 @@
                 "pts_for": 1598,
                 "pts_against": 1502,
                 "diff": 96,
-                "home_record": "6-1",
+                "home_record": "6-2",
                 "away_record": "3-6",
                 "last5_form": [
                     "L",
+                    "W",
+                    "W",
                     "L",
-                    "W",
-                    "W",
                     "L"
                 ],
                 "is_bayern": false
@@ -384,13 +384,13 @@
                 "pts_against": 1583,
                 "diff": -105,
                 "home_record": "1-6",
-                "away_record": "3-6",
+                "away_record": "4-6",
                 "last5_form": [
-                    "L",
                     "W",
                     "L",
                     "L",
-                    "L"
+                    "L",
+                    "W"
                 ],
                 "is_bayern": true
             },
