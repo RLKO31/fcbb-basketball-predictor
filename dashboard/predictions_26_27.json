@@ -1,23 +1,23 @@
 {
     "season": "2026-2027",
-    "generated_date": "2026-12-14",
-    "last_sync_timestamp": "2026-12-14 21:37 CEST",
+    "generated_date": "2026-12-16",
+    "last_sync_timestamp": "2026-12-16 01:09 CEST",
     "total_matches": 76,
     "performance_tracking": {
-        "played_matches": 28,
+        "played_matches": 29,
         "winner_hits": 17,
-        "winner_accuracy": 60.7,
-        "mean_home_error": 11.5,
-        "mean_away_error": 12.6,
-        "mean_spread_error": 15.0,
-        "mean_total_error": 20.1
+        "winner_accuracy": 58.6,
+        "mean_home_error": 11.8,
+        "mean_away_error": 13.1,
+        "mean_spread_error": 14.8,
+        "mean_total_error": 21.1
     },
     "overall": {
-        "wins": 47,
-        "losses": 29,
-        "win_rate": 61.8,
-        "avg_points_scored": 86.7,
-        "avg_points_conceded": 81.0
+        "wins": 51,
+        "losses": 25,
+        "win_rate": 67.1,
+        "avg_points_scored": 87.3,
+        "avg_points_conceded": 80.9
     },
     "competitions": {
         "BBL": {
@@ -25,17 +25,17 @@
             "wins": 31,
             "losses": 3,
             "win_rate": 91.2,
-            "avg_points": 91.6,
-            "avg_conceded": 76.1,
+            "avg_points": 91.4,
+            "avg_conceded": 75.4,
             "projected_finish": "1st Seed (Championship Favorite)"
         },
         "EuroLeague": {
             "games": 38,
-            "wins": 12,
-            "losses": 26,
-            "win_rate": 31.6,
-            "avg_points": 82.3,
-            "avg_conceded": 86.7,
+            "wins": 16,
+            "losses": 22,
+            "win_rate": 42.1,
+            "avg_points": 83.6,
+            "avg_conceded": 86.9,
             "projected_finish": "Play-In / Top 8 Contender"
         },
         "BBL-Pokal": {
@@ -43,8 +43,8 @@
             "wins": 4,
             "losses": 0,
             "win_rate": 100.0,
-            "avg_points": 86.5,
-            "avg_conceded": 69.0,
+            "avg_points": 88.0,
+            "avg_conceded": 71.0,
             "projected_finish": "TOP FOUR Champion"
         }
     },
@@ -2086,8 +2086,8 @@
             "date": "2026-12-15",
             "month": "2026-12",
             "venue": "Movistar Arena",
-            "status": "UPCOMING (FORECAST)",
-            "is_played": false,
+            "status": "FINAL (PLAYED)",
+            "is_played": true,
             "home_team": "Real Madrid",
             "away_team": "FC Bayern M\u00fcnchen",
             "opponent": "Real Madrid",
@@ -2110,8 +2110,28 @@
                 "total_points": 151,
                 "over_under_line": 150.5
             },
-            "actual_score": null,
-            "comparison": null,
+            "actual_score": {
+                "home": 99,
+                "away": 100,
+                "bayern": 100,
+                "opponent": 99,
+                "formatted": "99 : 100",
+                "bayern_formatted": "FC Bayern 100 : 99 Real Madrid",
+                "margin": -1,
+                "total_points": 199
+            },
+            "comparison": {
+                "winner_hit": false,
+                "actual_winner": "FC Bayern M\u00fcnchen",
+                "predicted_winner": "Real Madrid",
+                "diff_home": 20,
+                "diff_away": 28,
+                "abs_diff_home": 20,
+                "abs_diff_away": 28,
+                "diff_margin": -8,
+                "abs_diff_margin": 8,
+                "diff_total": 48
+            },
             "tactical_factors": {
                 "projected_pace": 71.8,
                 "rest_days": {
@@ -2142,22 +2162,22 @@
             "opponent": "ratiopharm ulm",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 83.7,
-                "away_win": 16.3,
-                "bayern_win": 83.7,
+                "home_win": 85.2,
+                "away_win": 14.8,
+                "bayern_win": 85.2,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 85,
-                "away": 73,
-                "bayern": 85,
-                "opponent": 73,
-                "formatted": "85 : 73",
-                "bayern_formatted": "FC Bayern 85 : 73 ratiopharm ulm",
-                "margin": 12,
-                "total_points": 158,
-                "over_under_line": 157.5
+                "home": 91,
+                "away": 80,
+                "bayern": 91,
+                "opponent": 80,
+                "formatted": "91 : 80",
+                "bayern_formatted": "FC Bayern 91 : 80 ratiopharm ulm",
+                "margin": 11,
+                "total_points": 171,
+                "over_under_line": 170.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2170,10 +2190,10 @@
                     "opponent": 14,
                     "advantage": "ratiopharm ulm"
                 },
-                "net_rating_diff": 7.0,
-                "home_off_rating": 109.6,
+                "net_rating_diff": 9.9,
+                "home_off_rating": 119.6,
                 "away_off_rating": 109.7,
-                "home_def_rating": 110.8,
+                "home_def_rating": 117.9,
                 "away_def_rating": 117.8
             }
         },
@@ -2191,22 +2211,22 @@
             "opponent": "Panathinaikos AKTOR Athens",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 53.3,
-                "away_win": 46.7,
-                "bayern_win": 53.3,
+                "home_win": 80.0,
+                "away_win": 20.0,
+                "bayern_win": 80.0,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 82,
-                "away": 81,
-                "bayern": 82,
-                "opponent": 81,
-                "formatted": "82 : 81",
-                "bayern_formatted": "FC Bayern 82 : 81 Panathinaikos AKTOR Athens",
-                "margin": 1,
-                "total_points": 163,
-                "over_under_line": 162.5
+                "home": 91,
+                "away": 77,
+                "bayern": 91,
+                "opponent": 77,
+                "formatted": "91 : 77",
+                "bayern_formatted": "FC Bayern 91 : 77 Panathinaikos AKTOR Athens",
+                "margin": 14,
+                "total_points": 168,
+                "over_under_line": 167.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2219,10 +2239,10 @@
                     "opponent": 7,
                     "advantage": "Panathinaikos AKTOR Athens"
                 },
-                "net_rating_diff": -14.5,
-                "home_off_rating": 110.6,
+                "net_rating_diff": -12.5,
+                "home_off_rating": 120.5,
                 "away_off_rating": 116.0,
-                "home_def_rating": 108.6,
+                "home_def_rating": 116.5,
                 "away_def_rating": 99.5
             }
         },
@@ -2289,22 +2309,22 @@
             "opponent": "Olympiacos Piraeus",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 26.1,
-                "away_win": 73.9,
-                "bayern_win": 26.1,
+                "home_win": 45.1,
+                "away_win": 54.9,
+                "bayern_win": 45.1,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 70,
-                "away": 83,
-                "bayern": 70,
-                "opponent": 83,
-                "formatted": "70 : 83",
-                "bayern_formatted": "FC Bayern 70 : 83 Olympiacos Piraeus",
+                "home": 74,
+                "away": 87,
+                "bayern": 74,
+                "opponent": 87,
+                "formatted": "74 : 87",
+                "bayern_formatted": "FC Bayern 74 : 87 Olympiacos Piraeus",
                 "margin": -13,
-                "total_points": 153,
-                "over_under_line": 152.5
+                "total_points": 161,
+                "over_under_line": 160.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2317,10 +2337,10 @@
                     "opponent": 7,
                     "advantage": "Olympiacos Piraeus"
                 },
-                "net_rating_diff": -43.6,
-                "home_off_rating": 111.4,
+                "net_rating_diff": -37.5,
+                "home_off_rating": 122.5,
                 "away_off_rating": 147.0,
-                "home_def_rating": 109.0,
+                "home_def_rating": 114.0,
                 "away_def_rating": 100.9
             }
         },
@@ -2387,22 +2407,22 @@
             "opponent": "Besiktas Istanbul",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 64.8,
-                "away_win": 35.2,
-                "bayern_win": 64.8,
+                "home_win": 72.6,
+                "away_win": 27.4,
+                "bayern_win": 72.6,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 80,
+                "home": 85,
                 "away": 75,
-                "bayern": 80,
+                "bayern": 85,
                 "opponent": 75,
-                "formatted": "80 : 75",
-                "bayern_formatted": "FC Bayern 80 : 75 Besiktas Istanbul",
-                "margin": 5,
-                "total_points": 155,
-                "over_under_line": 154.5
+                "formatted": "85 : 75",
+                "bayern_formatted": "FC Bayern 85 : 75 Besiktas Istanbul",
+                "margin": 10,
+                "total_points": 160,
+                "over_under_line": 159.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2415,10 +2435,10 @@
                     "opponent": 14,
                     "advantage": "Besiktas Istanbul"
                 },
-                "net_rating_diff": -14.4,
-                "home_off_rating": 107.3,
+                "net_rating_diff": -9.5,
+                "home_off_rating": 117.5,
                 "away_off_rating": 131.8,
-                "home_def_rating": 110.6,
+                "home_def_rating": 115.9,
                 "away_def_rating": 120.7
             }
         },
@@ -2436,22 +2456,22 @@
             "opponent": "BG G\u00f6ttingen",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 28.4,
-                "away_win": 71.6,
-                "bayern_win": 71.6,
+                "home_win": 26.9,
+                "away_win": 73.1,
+                "bayern_win": 73.1,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 81,
-                "away": 94,
-                "bayern": 94,
+                "away": 97,
+                "bayern": 97,
                 "opponent": 81,
-                "formatted": "81 : 94",
-                "bayern_formatted": "FC Bayern 94 : 81 BG G\u00f6ttingen",
-                "margin": -13,
-                "total_points": 175,
-                "over_under_line": 174.5
+                "formatted": "81 : 97",
+                "bayern_formatted": "FC Bayern 97 : 81 BG G\u00f6ttingen",
+                "margin": -16,
+                "total_points": 178,
+                "over_under_line": 177.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2464,11 +2484,11 @@
                     "opponent": 7,
                     "advantage": "BG G\u00f6ttingen"
                 },
-                "net_rating_diff": -28.5,
+                "net_rating_diff": -34.1,
                 "home_off_rating": 96.1,
-                "away_off_rating": 108.3,
+                "away_off_rating": 118.1,
                 "home_def_rating": 124.8,
-                "away_def_rating": 108.4
+                "away_def_rating": 112.6
             }
         },
         {
@@ -2485,22 +2505,22 @@
             "opponent": "Dubai Basketball",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 78.7,
-                "away_win": 21.3,
-                "bayern_win": 21.3,
+                "home_win": 78.5,
+                "away_win": 21.5,
+                "bayern_win": 21.5,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 86,
-                "away": 77,
-                "bayern": 77,
+                "away": 74,
+                "bayern": 74,
                 "opponent": 86,
-                "formatted": "86 : 77",
-                "bayern_formatted": "FC Bayern 77 : 86 Dubai Basketball",
-                "margin": 9,
-                "total_points": 163,
-                "over_under_line": 162.5
+                "formatted": "86 : 74",
+                "bayern_formatted": "FC Bayern 74 : 86 Dubai Basketball",
+                "margin": 12,
+                "total_points": 160,
+                "over_under_line": 159.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2513,11 +2533,11 @@
                     "opponent": 14,
                     "advantage": "Dubai Basketball"
                 },
-                "net_rating_diff": 18.9,
+                "net_rating_diff": 13.4,
                 "home_off_rating": 148.4,
-                "away_off_rating": 112.6,
+                "away_off_rating": 121.6,
                 "home_def_rating": 126.2,
-                "away_def_rating": 109.3
+                "away_def_rating": 112.8
             }
         },
         {
@@ -2534,22 +2554,22 @@
             "opponent": "HAKRO Merlins Crailsheim",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 83.2,
-                "away_win": 16.8,
-                "bayern_win": 83.2,
+                "home_win": 92.7,
+                "away_win": 7.3,
+                "bayern_win": 92.7,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 92,
-                "away": 70,
-                "bayern": 92,
-                "opponent": 70,
-                "formatted": "92 : 70",
-                "bayern_formatted": "FC Bayern 92 : 70 HAKRO Merlins Crailsheim",
+                "home": 88,
+                "away": 66,
+                "bayern": 88,
+                "opponent": 66,
+                "formatted": "88 : 66",
+                "bayern_formatted": "FC Bayern 88 : 66 HAKRO Merlins Crailsheim",
                 "margin": 22,
-                "total_points": 162,
-                "over_under_line": 161.5
+                "total_points": 154,
+                "over_under_line": 153.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2562,10 +2582,10 @@
                     "opponent": 7,
                     "advantage": "HAKRO Merlins Crailsheim"
                 },
-                "net_rating_diff": 27.4,
-                "home_off_rating": 112.0,
+                "net_rating_diff": 30.6,
+                "home_off_rating": 117.9,
                 "away_off_rating": 104.3,
-                "home_def_rating": 111.7,
+                "home_def_rating": 114.4,
                 "away_def_rating": 131.4
             }
         },
@@ -2583,22 +2603,22 @@
             "opponent": "Maccabi Playtika Tel Aviv",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 74.8,
-                "away_win": 25.2,
-                "bayern_win": 25.2,
+                "home_win": 72.6,
+                "away_win": 27.4,
+                "bayern_win": 27.4,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 81,
-                "away": 73,
-                "bayern": 73,
+                "away": 72,
+                "bayern": 72,
                 "opponent": 81,
-                "formatted": "81 : 73",
-                "bayern_formatted": "FC Bayern 73 : 81 Maccabi Playtika Tel Aviv",
-                "margin": 8,
-                "total_points": 154,
-                "over_under_line": 153.5
+                "formatted": "81 : 72",
+                "bayern_formatted": "FC Bayern 72 : 81 Maccabi Playtika Tel Aviv",
+                "margin": 9,
+                "total_points": 153,
+                "over_under_line": 152.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2611,11 +2631,11 @@
                     "opponent": 14,
                     "advantage": "Maccabi Playtika Tel Aviv"
                 },
-                "net_rating_diff": 5.6,
+                "net_rating_diff": 2.9,
                 "home_off_rating": 121.2,
-                "away_off_rating": 114.1,
+                "away_off_rating": 117.9,
                 "home_def_rating": 110.0,
-                "away_def_rating": 108.4
+                "away_def_rating": 109.5
             }
         },
         {
@@ -2632,22 +2652,22 @@
             "opponent": "Panathinaikos AKTOR Athens",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 66.3,
-                "away_win": 33.7,
-                "bayern_win": 33.7,
+                "home_win": 60.2,
+                "away_win": 39.8,
+                "bayern_win": 39.8,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 79,
-                "away": 76,
-                "bayern": 76,
-                "opponent": 79,
-                "formatted": "79 : 76",
-                "bayern_formatted": "FC Bayern 76 : 79 Panathinaikos AKTOR Athens",
-                "margin": 3,
-                "total_points": 155,
-                "over_under_line": 154.5
+                "home": 83,
+                "away": 75,
+                "bayern": 75,
+                "opponent": 83,
+                "formatted": "83 : 75",
+                "bayern_formatted": "FC Bayern 75 : 83 Panathinaikos AKTOR Athens",
+                "margin": 8,
+                "total_points": 158,
+                "over_under_line": 157.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2660,11 +2680,11 @@
                     "opponent": 14,
                     "advantage": "Panathinaikos AKTOR Athens"
                 },
-                "net_rating_diff": -3.4,
-                "home_off_rating": 112.7,
-                "away_off_rating": 111.4,
-                "home_def_rating": 114.0,
-                "away_def_rating": 109.3
+                "net_rating_diff": -22.9,
+                "home_off_rating": 107.1,
+                "away_off_rating": 112.4,
+                "home_def_rating": 126.6,
+                "away_def_rating": 109.0
             }
         },
         {
@@ -2681,22 +2701,22 @@
             "opponent": "Bamberg Baskets",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 30.7,
-                "away_win": 69.3,
-                "bayern_win": 69.3,
+                "home_win": 31.1,
+                "away_win": 68.9,
+                "bayern_win": 68.9,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 76,
-                "away": 94,
-                "bayern": 94,
-                "opponent": 76,
-                "formatted": "76 : 94",
-                "bayern_formatted": "FC Bayern 94 : 76 Bamberg Baskets",
-                "margin": -18,
-                "total_points": 170,
-                "over_under_line": 169.5
+                "home": 74,
+                "away": 93,
+                "bayern": 93,
+                "opponent": 74,
+                "formatted": "74 : 93",
+                "bayern_formatted": "FC Bayern 93 : 74 Bamberg Baskets",
+                "margin": -19,
+                "total_points": 167,
+                "over_under_line": 166.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2709,11 +2729,11 @@
                     "opponent": 14,
                     "advantage": "Bamberg Baskets"
                 },
-                "net_rating_diff": -49.1,
+                "net_rating_diff": -48.4,
                 "home_off_rating": 98.1,
-                "away_off_rating": 109.8,
+                "away_off_rating": 109.9,
                 "home_def_rating": 147.1,
-                "away_def_rating": 109.7
+                "away_def_rating": 110.4
             }
         },
         {
@@ -2730,22 +2750,22 @@
             "opponent": "EA7 Emporio Armani Milan",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 70.8,
-                "away_win": 29.2,
-                "bayern_win": 70.8,
+                "home_win": 62.2,
+                "away_win": 37.8,
+                "bayern_win": 62.2,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 94,
-                "away": 74,
-                "bayern": 94,
-                "opponent": 74,
-                "formatted": "94 : 74",
-                "bayern_formatted": "FC Bayern 94 : 74 EA7 Emporio Armani Milan",
-                "margin": 20,
-                "total_points": 168,
-                "over_under_line": 167.5
+                "home": 84,
+                "away": 76,
+                "bayern": 84,
+                "opponent": 76,
+                "formatted": "84 : 76",
+                "bayern_formatted": "FC Bayern 84 : 76 EA7 Emporio Armani Milan",
+                "margin": 8,
+                "total_points": 160,
+                "over_under_line": 159.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2758,10 +2778,10 @@
                     "opponent": 14,
                     "advantage": "EA7 Emporio Armani Milan"
                 },
-                "net_rating_diff": -15.9,
-                "home_off_rating": 113.4,
+                "net_rating_diff": -17.0,
+                "home_off_rating": 112.7,
                 "away_off_rating": 112.8,
-                "home_def_rating": 108.5,
+                "home_def_rating": 108.8,
                 "away_def_rating": 91.9
             }
         },
@@ -2779,22 +2799,22 @@
             "opponent": "Telekom Baskets Bonn",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 79.6,
-                "away_win": 20.4,
-                "bayern_win": 79.6,
+                "home_win": 84.5,
+                "away_win": 15.5,
+                "bayern_win": 84.5,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 97,
-                "away": 92,
-                "bayern": 97,
-                "opponent": 92,
-                "formatted": "97 : 92",
-                "bayern_formatted": "FC Bayern 97 : 92 Telekom Baskets Bonn",
-                "margin": 5,
-                "total_points": 189,
-                "over_under_line": 188.5
+                "home": 89,
+                "away": 81,
+                "bayern": 89,
+                "opponent": 81,
+                "formatted": "89 : 81",
+                "bayern_formatted": "FC Bayern 89 : 81 Telekom Baskets Bonn",
+                "margin": 8,
+                "total_points": 170,
+                "over_under_line": 169.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2807,10 +2827,10 @@
                     "opponent": 14,
                     "advantage": "Telekom Baskets Bonn"
                 },
-                "net_rating_diff": 19.9,
-                "home_off_rating": 118.4,
+                "net_rating_diff": 14.9,
+                "home_off_rating": 114.1,
                 "away_off_rating": 98.9,
-                "home_def_rating": 106.7,
+                "home_def_rating": 107.4,
                 "away_def_rating": 107.1
             }
         },
@@ -2828,22 +2848,22 @@
             "opponent": "Valencia Basket",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 56.2,
-                "away_win": 43.8,
-                "bayern_win": 56.2,
+                "home_win": 58.9,
+                "away_win": 41.1,
+                "bayern_win": 58.9,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 84,
-                "away": 83,
-                "bayern": 84,
-                "opponent": 83,
-                "formatted": "84 : 83",
-                "bayern_formatted": "FC Bayern 84 : 83 Valencia Basket",
+                "home": 77,
+                "away": 76,
+                "bayern": 77,
+                "opponent": 76,
+                "formatted": "77 : 76",
+                "bayern_formatted": "FC Bayern 77 : 76 Valencia Basket",
                 "margin": 1,
-                "total_points": 167,
-                "over_under_line": 166.5
+                "total_points": 153,
+                "over_under_line": 152.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2856,10 +2876,10 @@
                     "opponent": 14,
                     "advantage": "Valencia Basket"
                 },
-                "net_rating_diff": -10.0,
-                "home_off_rating": 121.9,
+                "net_rating_diff": -13.7,
+                "home_off_rating": 115.6,
                 "away_off_rating": 142.1,
-                "home_def_rating": 111.0,
+                "home_def_rating": 108.4,
                 "away_def_rating": 121.2
             }
         },
@@ -2877,22 +2897,22 @@
             "opponent": "ratiopharm ulm",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 27.5,
-                "away_win": 72.5,
-                "bayern_win": 72.5,
+                "home_win": 32.6,
+                "away_win": 67.4,
+                "bayern_win": 67.4,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 78,
-                "away": 94,
-                "bayern": 94,
-                "opponent": 78,
-                "formatted": "78 : 94",
-                "bayern_formatted": "FC Bayern 94 : 78 ratiopharm ulm",
-                "margin": -16,
-                "total_points": 172,
-                "over_under_line": 171.5
+                "home": 76,
+                "away": 90,
+                "bayern": 90,
+                "opponent": 76,
+                "formatted": "76 : 90",
+                "bayern_formatted": "FC Bayern 90 : 76 ratiopharm ulm",
+                "margin": -14,
+                "total_points": 166,
+                "over_under_line": 165.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2905,11 +2925,11 @@
                     "opponent": 14,
                     "advantage": "ratiopharm ulm"
                 },
-                "net_rating_diff": -24.7,
-                "home_off_rating": 100.1,
-                "away_off_rating": 120.2,
-                "home_def_rating": 116.6,
-                "away_def_rating": 112.0
+                "net_rating_diff": -20.3,
+                "home_off_rating": 109.7,
+                "away_off_rating": 112.8,
+                "home_def_rating": 124.8,
+                "away_def_rating": 107.6
             }
         },
         {
@@ -2926,22 +2946,22 @@
             "opponent": "Crvena Zvezda Meridianbet Belgrade",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 49.1,
-                "away_win": 50.9,
-                "bayern_win": 49.1,
-                "tip": "OPPONENT WIN",
+                "home_win": 52.4,
+                "away_win": 47.6,
+                "bayern_win": 52.4,
+                "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 72,
-                "away": 85,
-                "bayern": 72,
-                "opponent": 85,
-                "formatted": "72 : 85",
-                "bayern_formatted": "FC Bayern 72 : 85 Crvena Zvezda Meridianbet Belgrade",
-                "margin": -13,
-                "total_points": 157,
-                "over_under_line": 156.5
+                "home": 83,
+                "away": 82,
+                "bayern": 83,
+                "opponent": 82,
+                "formatted": "83 : 82",
+                "bayern_formatted": "FC Bayern 83 : 82 Crvena Zvezda Meridianbet Belgrade",
+                "margin": 1,
+                "total_points": 165,
+                "over_under_line": 164.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2954,10 +2974,10 @@
                     "opponent": 14,
                     "advantage": "Crvena Zvezda Meridianbet Belgrade"
                 },
-                "net_rating_diff": -29.6,
-                "home_off_rating": 122.9,
+                "net_rating_diff": -32.5,
+                "home_off_rating": 115.6,
                 "away_off_rating": 143.5,
-                "home_def_rating": 110.7,
+                "home_def_rating": 106.4,
                 "away_def_rating": 101.7
             }
         },
@@ -2975,22 +2995,22 @@
             "opponent": "Olympiacos Piraeus",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 79.3,
-                "away_win": 20.7,
-                "bayern_win": 20.7,
+                "home_win": 81.0,
+                "away_win": 19.0,
+                "bayern_win": 19.0,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 82,
-                "away": 76,
-                "bayern": 76,
-                "opponent": 82,
-                "formatted": "82 : 76",
-                "bayern_formatted": "FC Bayern 76 : 82 Olympiacos Piraeus",
+                "home": 83,
+                "away": 77,
+                "bayern": 77,
+                "opponent": 83,
+                "formatted": "83 : 77",
+                "bayern_formatted": "FC Bayern 77 : 83 Olympiacos Piraeus",
                 "margin": 6,
-                "total_points": 158,
-                "over_under_line": 157.5
+                "total_points": 160,
+                "over_under_line": 159.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3003,11 +3023,11 @@
                     "opponent": 14,
                     "advantage": "Olympiacos Piraeus"
                 },
-                "net_rating_diff": 14.2,
-                "home_off_rating": 115.6,
-                "away_off_rating": 117.0,
-                "home_def_rating": 97.5,
-                "away_def_rating": 113.1
+                "net_rating_diff": 11.6,
+                "home_off_rating": 121.2,
+                "away_off_rating": 115.3,
+                "home_def_rating": 103.1,
+                "away_def_rating": 108.9
             }
         },
         {
@@ -3024,9 +3044,9 @@
             "opponent": "NINERS Chemnitz",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 87.7,
-                "away_win": 12.3,
-                "bayern_win": 87.7,
+                "home_win": 86.8,
+                "away_win": 13.2,
+                "bayern_win": 86.8,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
@@ -3052,10 +3072,10 @@
                     "opponent": 14,
                     "advantage": "NINERS Chemnitz"
                 },
-                "net_rating_diff": 7.2,
-                "home_off_rating": 114.9,
+                "net_rating_diff": 9.3,
+                "home_off_rating": 114.0,
                 "away_off_rating": 116.4,
-                "home_def_rating": 113.3,
+                "home_def_rating": 110.3,
                 "away_def_rating": 122.0
             }
         },
@@ -3080,15 +3100,15 @@
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 82,
-                "away": 72,
-                "bayern": 72,
-                "opponent": 82,
-                "formatted": "82 : 72",
-                "bayern_formatted": "FC Bayern 72 : 82 Virtus Segafredo Bologna",
-                "margin": 10,
-                "total_points": 154,
-                "over_under_line": 153.5
+                "home": 86,
+                "away": 71,
+                "bayern": 71,
+                "opponent": 86,
+                "formatted": "86 : 71",
+                "bayern_formatted": "FC Bayern 71 : 86 Virtus Segafredo Bologna",
+                "margin": 15,
+                "total_points": 157,
+                "over_under_line": 156.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3101,11 +3121,11 @@
                     "opponent": 14,
                     "advantage": "Virtus Segafredo Bologna"
                 },
-                "net_rating_diff": 4.5,
+                "net_rating_diff": 2.4,
                 "home_off_rating": 130.4,
-                "away_off_rating": 116.4,
+                "away_off_rating": 115.6,
                 "home_def_rating": 120.7,
-                "away_def_rating": 111.2
+                "away_def_rating": 108.3
             }
         },
         {
@@ -3122,22 +3142,22 @@
             "opponent": "EWE Baskets Oldenburg",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 29.2,
-                "away_win": 70.8,
-                "bayern_win": 70.8,
+                "home_win": 30.5,
+                "away_win": 69.5,
+                "bayern_win": 69.5,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 79,
+                "home": 73,
                 "away": 89,
                 "bayern": 89,
-                "opponent": 79,
-                "formatted": "79 : 89",
-                "bayern_formatted": "FC Bayern 89 : 79 EWE Baskets Oldenburg",
-                "margin": -10,
-                "total_points": 168,
-                "over_under_line": 167.5
+                "opponent": 73,
+                "formatted": "73 : 89",
+                "bayern_formatted": "FC Bayern 89 : 73 EWE Baskets Oldenburg",
+                "margin": -16,
+                "total_points": 162,
+                "over_under_line": 161.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3150,11 +3170,11 @@
                     "opponent": 14,
                     "advantage": "EWE Baskets Oldenburg"
                 },
-                "net_rating_diff": -72.5,
+                "net_rating_diff": -72.4,
                 "home_off_rating": 82.4,
-                "away_off_rating": 111.8,
+                "away_off_rating": 110.9,
                 "home_def_rating": 155.2,
-                "away_def_rating": 112.1
+                "away_def_rating": 111.3
             }
         },
         {
@@ -3171,20 +3191,20 @@
             "opponent": "ALBA Berlin",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 89.7,
-                "away_win": 10.3,
-                "bayern_win": 89.7,
+                "home_win": 89.6,
+                "away_win": 10.4,
+                "bayern_win": 89.6,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 89,
-                "away": 69,
-                "bayern": 89,
-                "opponent": 69,
-                "formatted": "89 : 69",
-                "bayern_formatted": "FC Bayern 89 : 69 ALBA Berlin",
-                "margin": 20,
+                "home": 88,
+                "away": 70,
+                "bayern": 88,
+                "opponent": 70,
+                "formatted": "88 : 70",
+                "bayern_formatted": "FC Bayern 88 : 70 ALBA Berlin",
+                "margin": 18,
                 "total_points": 158,
                 "over_under_line": 157.5
             },
@@ -3199,10 +3219,10 @@
                     "opponent": 14,
                     "advantage": "ALBA Berlin"
                 },
-                "net_rating_diff": 24.8,
-                "home_off_rating": 113.2,
+                "net_rating_diff": 27.2,
+                "home_off_rating": 113.1,
                 "away_off_rating": 102.1,
-                "home_def_rating": 111.9,
+                "home_def_rating": 109.4,
                 "away_def_rating": 125.6
             }
         },
@@ -3220,22 +3240,22 @@
             "opponent": "W\u00fcrzburg Baskets",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 87.8,
-                "away_win": 12.2,
-                "bayern_win": 87.8,
+                "home_win": 87.6,
+                "away_win": 12.4,
+                "bayern_win": 87.6,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 87,
+                "home": 88,
                 "away": 71,
-                "bayern": 87,
+                "bayern": 88,
                 "opponent": 71,
-                "formatted": "87 : 71",
-                "bayern_formatted": "FC Bayern 87 : 71 W\u00fcrzburg Baskets",
-                "margin": 16,
-                "total_points": 158,
-                "over_under_line": 157.5
+                "formatted": "88 : 71",
+                "bayern_formatted": "FC Bayern 88 : 71 W\u00fcrzburg Baskets",
+                "margin": 17,
+                "total_points": 159,
+                "over_under_line": 158.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3248,10 +3268,10 @@
                     "opponent": 14,
                     "advantage": "W\u00fcrzburg Baskets"
                 },
-                "net_rating_diff": 36.4,
-                "home_off_rating": 114.5,
+                "net_rating_diff": 37.6,
+                "home_off_rating": 114.6,
                 "away_off_rating": 102.1,
-                "home_def_rating": 107.5,
+                "home_def_rating": 106.4,
                 "away_def_rating": 131.5
             }
         },
@@ -3269,22 +3289,22 @@
             "opponent": "ALBA Berlin",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 32.1,
-                "away_win": 67.9,
-                "bayern_win": 67.9,
+                "home_win": 39.2,
+                "away_win": 60.8,
+                "bayern_win": 60.8,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 85,
-                "away": 96,
-                "bayern": 96,
+                "away": 95,
+                "bayern": 95,
                 "opponent": 85,
-                "formatted": "85 : 96",
-                "bayern_formatted": "FC Bayern 96 : 85 ALBA Berlin",
-                "margin": -11,
-                "total_points": 181,
-                "over_under_line": 180.5
+                "formatted": "85 : 95",
+                "bayern_formatted": "FC Bayern 95 : 85 ALBA Berlin",
+                "margin": -10,
+                "total_points": 180,
+                "over_under_line": 179.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3297,11 +3317,11 @@
                     "opponent": 8,
                     "advantage": "ALBA Berlin"
                 },
-                "net_rating_diff": -37.4,
-                "home_off_rating": 96.7,
-                "away_off_rating": 115.9,
-                "home_def_rating": 123.4,
-                "away_def_rating": 105.2
+                "net_rating_diff": -36.5,
+                "home_off_rating": 97.8,
+                "away_off_rating": 116.7,
+                "home_def_rating": 122.3,
+                "away_def_rating": 104.7
             }
         },
         {
@@ -3318,22 +3338,22 @@
             "opponent": "LDLC ASVEL Villeurbanne",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 72.4,
-                "away_win": 27.6,
-                "bayern_win": 72.4,
+                "home_win": 72.0,
+                "away_win": 28.0,
+                "bayern_win": 72.0,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 93,
-                "away": 78,
-                "bayern": 93,
-                "opponent": 78,
-                "formatted": "93 : 78",
-                "bayern_formatted": "FC Bayern 93 : 78 LDLC ASVEL Villeurbanne",
-                "margin": 15,
-                "total_points": 171,
-                "over_under_line": 170.5
+                "home": 94,
+                "away": 81,
+                "bayern": 94,
+                "opponent": 81,
+                "formatted": "94 : 81",
+                "bayern_formatted": "FC Bayern 94 : 81 LDLC ASVEL Villeurbanne",
+                "margin": 13,
+                "total_points": 175,
+                "over_under_line": 174.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3346,10 +3366,10 @@
                     "opponent": 14,
                     "advantage": "LDLC ASVEL Villeurbanne"
                 },
-                "net_rating_diff": 16.9,
-                "home_off_rating": 119.1,
+                "net_rating_diff": 17.7,
+                "home_off_rating": 119.7,
                 "away_off_rating": 132.1,
-                "home_def_rating": 107.9,
+                "home_def_rating": 107.6,
                 "away_def_rating": 137.7
             }
         },
@@ -3367,22 +3387,22 @@
             "opponent": "W\u00fcrzburg Baskets",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 89.2,
-                "away_win": 10.8,
-                "bayern_win": 89.2,
+                "home_win": 89.0,
+                "away_win": 11.0,
+                "bayern_win": 89.0,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 89,
+                "home": 90,
                 "away": 70,
-                "bayern": 89,
+                "bayern": 90,
                 "opponent": 70,
-                "formatted": "89 : 70",
-                "bayern_formatted": "FC Bayern 89 : 70 W\u00fcrzburg Baskets",
-                "margin": 19,
-                "total_points": 159,
-                "over_under_line": 158.5
+                "formatted": "90 : 70",
+                "bayern_formatted": "FC Bayern 90 : 70 W\u00fcrzburg Baskets",
+                "margin": 20,
+                "total_points": 160,
+                "over_under_line": 159.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3395,11 +3415,11 @@
                     "opponent": 14,
                     "advantage": "W\u00fcrzburg Baskets"
                 },
-                "net_rating_diff": 38.6,
-                "home_off_rating": 122.8,
+                "net_rating_diff": 38.8,
+                "home_off_rating": 122.9,
                 "away_off_rating": 99.2,
-                "home_def_rating": 107.5,
-                "away_def_rating": 122.5
+                "home_def_rating": 108.6,
+                "away_def_rating": 123.7
             }
         },
         {
@@ -3416,22 +3436,22 @@
             "opponent": "Anadolu Efes Istanbul",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 76.3,
-                "away_win": 23.7,
-                "bayern_win": 76.3,
+                "home_win": 77.4,
+                "away_win": 22.6,
+                "bayern_win": 77.4,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 88,
+                "home": 90,
                 "away": 73,
-                "bayern": 88,
+                "bayern": 90,
                 "opponent": 73,
-                "formatted": "88 : 73",
-                "bayern_formatted": "FC Bayern 88 : 73 Anadolu Efes Istanbul",
-                "margin": 15,
-                "total_points": 161,
-                "over_under_line": 160.5
+                "formatted": "90 : 73",
+                "bayern_formatted": "FC Bayern 90 : 73 Anadolu Efes Istanbul",
+                "margin": 17,
+                "total_points": 163,
+                "over_under_line": 162.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3444,10 +3464,10 @@
                     "opponent": 14,
                     "advantage": "Anadolu Efes Istanbul"
                 },
-                "net_rating_diff": 30.1,
-                "home_off_rating": 123.8,
+                "net_rating_diff": 29.6,
+                "home_off_rating": 124.1,
                 "away_off_rating": 129.3,
-                "home_def_rating": 104.9,
+                "home_def_rating": 105.8,
                 "away_def_rating": 140.5
             }
         },
@@ -3465,9 +3485,9 @@
             "opponent": "Hapoel Tel Aviv",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 75.3,
-                "away_win": 24.7,
-                "bayern_win": 75.3,
+                "home_win": 74.6,
+                "away_win": 25.4,
+                "bayern_win": 74.6,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
@@ -3493,10 +3513,10 @@
                     "opponent": 14,
                     "advantage": "Hapoel Tel Aviv"
                 },
-                "net_rating_diff": 22.2,
-                "home_off_rating": 123.5,
+                "net_rating_diff": 22.6,
+                "home_off_rating": 124.5,
                 "away_off_rating": 115.5,
-                "home_def_rating": 104.1,
+                "home_def_rating": 104.8,
                 "away_def_rating": 118.3
             }
         },
@@ -3514,22 +3534,22 @@
             "opponent": "MHP RIESEN Ludwigsburg",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 34.0,
-                "away_win": 66.0,
-                "bayern_win": 66.0,
+                "home_win": 34.3,
+                "away_win": 65.7,
+                "bayern_win": 65.7,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 79,
-                "away": 92,
-                "bayern": 92,
+                "away": 94,
+                "bayern": 94,
                 "opponent": 79,
-                "formatted": "79 : 92",
-                "bayern_formatted": "FC Bayern 92 : 79 MHP RIESEN Ludwigsburg",
-                "margin": -13,
-                "total_points": 171,
-                "over_under_line": 170.5
+                "formatted": "79 : 94",
+                "bayern_formatted": "FC Bayern 94 : 79 MHP RIESEN Ludwigsburg",
+                "margin": -15,
+                "total_points": 173,
+                "over_under_line": 172.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3542,11 +3562,11 @@
                     "opponent": 14,
                     "advantage": "MHP RIESEN Ludwigsburg"
                 },
-                "net_rating_diff": -40.0,
+                "net_rating_diff": -40.5,
                 "home_off_rating": 109.6,
-                "away_off_rating": 124.4,
+                "away_off_rating": 125.3,
                 "home_def_rating": 130.4,
-                "away_def_rating": 105.3
+                "away_def_rating": 105.6
             }
         },
         {
@@ -3563,22 +3583,22 @@
             "opponent": "Partizan Mozzart Bet Belgrade",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 74.0,
-                "away_win": 26.0,
-                "bayern_win": 26.0,
+                "home_win": 72.5,
+                "away_win": 27.5,
+                "bayern_win": 27.5,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 84,
+                "home": 85,
                 "away": 76,
                 "bayern": 76,
-                "opponent": 84,
-                "formatted": "84 : 76",
-                "bayern_formatted": "FC Bayern 76 : 84 Partizan Mozzart Bet Belgrade",
-                "margin": 8,
-                "total_points": 160,
-                "over_under_line": 159.5
+                "opponent": 85,
+                "formatted": "85 : 76",
+                "bayern_formatted": "FC Bayern 76 : 85 Partizan Mozzart Bet Belgrade",
+                "margin": 9,
+                "total_points": 161,
+                "over_under_line": 160.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3591,11 +3611,11 @@
                     "opponent": 14,
                     "advantage": "Partizan Mozzart Bet Belgrade"
                 },
-                "net_rating_diff": -16.3,
+                "net_rating_diff": -17.1,
                 "home_off_rating": 119.3,
-                "away_off_rating": 125.1,
+                "away_off_rating": 126.4,
                 "home_def_rating": 116.5,
-                "away_def_rating": 106.0
+                "away_def_rating": 106.6
             }
         },
         {
@@ -3612,22 +3632,22 @@
             "opponent": "ROSTOCK SEAWOLVES",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 75.6,
-                "away_win": 24.4,
-                "bayern_win": 75.6,
+                "home_win": 75.7,
+                "away_win": 24.3,
+                "bayern_win": 75.7,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 100,
-                "away": 83,
+                "away": 86,
                 "bayern": 100,
-                "opponent": 83,
-                "formatted": "100 : 83",
-                "bayern_formatted": "FC Bayern 100 : 83 ROSTOCK SEAWOLVES",
-                "margin": 17,
-                "total_points": 183,
-                "over_under_line": 182.5
+                "opponent": 86,
+                "formatted": "100 : 86",
+                "bayern_formatted": "FC Bayern 100 : 86 ROSTOCK SEAWOLVES",
+                "margin": 14,
+                "total_points": 186,
+                "over_under_line": 185.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3640,10 +3660,10 @@
                     "opponent": 14,
                     "advantage": "ROSTOCK SEAWOLVES"
                 },
-                "net_rating_diff": 8.5,
-                "home_off_rating": 120.2,
+                "net_rating_diff": 8.8,
+                "home_off_rating": 121.3,
                 "away_off_rating": 94.1,
-                "home_def_rating": 109.1,
+                "home_def_rating": 109.8,
                 "away_def_rating": 91.4
             }
         },
@@ -3661,22 +3681,22 @@
             "opponent": "Real Madrid",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 67.8,
-                "away_win": 32.2,
-                "bayern_win": 67.8,
+                "home_win": 57.8,
+                "away_win": 42.2,
+                "bayern_win": 57.8,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 85,
-                "away": 77,
-                "bayern": 85,
-                "opponent": 77,
-                "formatted": "85 : 77",
-                "bayern_formatted": "FC Bayern 85 : 77 Real Madrid",
-                "margin": 8,
-                "total_points": 162,
-                "over_under_line": 161.5
+                "home": 80,
+                "away": 79,
+                "bayern": 80,
+                "opponent": 79,
+                "formatted": "80 : 79",
+                "bayern_formatted": "FC Bayern 80 : 79 Real Madrid",
+                "margin": 1,
+                "total_points": 159,
+                "over_under_line": 158.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3689,11 +3709,11 @@
                     "opponent": 14,
                     "advantage": "Real Madrid"
                 },
-                "net_rating_diff": 3.6,
-                "home_off_rating": 123.8,
-                "away_off_rating": 110.0,
-                "home_def_rating": 110.5,
-                "away_def_rating": 100.3
+                "net_rating_diff": 14.0,
+                "home_off_rating": 124.6,
+                "away_off_rating": 137.9,
+                "home_def_rating": 112.0,
+                "away_def_rating": 139.3
             }
         },
         {
@@ -3710,22 +3730,22 @@
             "opponent": "Zalgiris Kaunas",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 40.4,
-                "away_win": 59.6,
-                "bayern_win": 40.4,
+                "home_win": 43.7,
+                "away_win": 56.3,
+                "bayern_win": 43.7,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
                 "home": 71,
-                "away": 86,
+                "away": 85,
                 "bayern": 71,
-                "opponent": 86,
-                "formatted": "71 : 86",
-                "bayern_formatted": "FC Bayern 71 : 86 Zalgiris Kaunas",
-                "margin": -15,
-                "total_points": 157,
-                "over_under_line": 156.5
+                "opponent": 85,
+                "formatted": "71 : 85",
+                "bayern_formatted": "FC Bayern 71 : 85 Zalgiris Kaunas",
+                "margin": -14,
+                "total_points": 156,
+                "over_under_line": 155.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3738,10 +3758,10 @@
                     "opponent": 14,
                     "advantage": "Zalgiris Kaunas"
                 },
-                "net_rating_diff": 8.5,
-                "home_off_rating": 122.0,
+                "net_rating_diff": 5.6,
+                "home_off_rating": 121.0,
                 "away_off_rating": 163.0,
-                "home_def_rating": 109.4,
+                "home_def_rating": 111.2,
                 "away_def_rating": 158.8
             }
         },
@@ -3759,20 +3779,20 @@
             "opponent": "Hamburg Towers",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 39.5,
-                "away_win": 60.5,
-                "bayern_win": 60.5,
+                "home_win": 36.2,
+                "away_win": 63.8,
+                "bayern_win": 63.8,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 86,
-                "away": 90,
-                "bayern": 90,
-                "opponent": 86,
-                "formatted": "86 : 90",
-                "bayern_formatted": "FC Bayern 90 : 86 Hamburg Towers",
-                "margin": -4,
+                "home": 85,
+                "away": 91,
+                "bayern": 91,
+                "opponent": 85,
+                "formatted": "85 : 91",
+                "bayern_formatted": "FC Bayern 91 : 85 Hamburg Towers",
+                "margin": -6,
                 "total_points": 176,
                 "over_under_line": 175.5
             },
@@ -3787,11 +3807,11 @@
                     "opponent": 14,
                     "advantage": "Hamburg Towers"
                 },
-                "net_rating_diff": -32.1,
+                "net_rating_diff": -30.2,
                 "home_off_rating": 97.4,
-                "away_off_rating": 116.0,
+                "away_off_rating": 115.1,
                 "home_def_rating": 125.4,
-                "away_def_rating": 111.9
+                "away_def_rating": 112.8
             }
         },
         {
@@ -3808,22 +3828,22 @@
             "opponent": "Baskonia Vitoria-Gasteiz",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 56.1,
-                "away_win": 43.9,
-                "bayern_win": 43.9,
-                "tip": "OPPONENT WIN",
+                "home_win": 50.0,
+                "away_win": 50.0,
+                "bayern_win": 50.0,
+                "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 83,
-                "away": 78,
-                "bayern": 78,
-                "opponent": 83,
-                "formatted": "83 : 78",
-                "bayern_formatted": "FC Bayern 78 : 83 Baskonia Vitoria-Gasteiz",
-                "margin": 5,
-                "total_points": 161,
-                "over_under_line": 160.5
+                "home": 82,
+                "away": 86,
+                "bayern": 86,
+                "opponent": 82,
+                "formatted": "82 : 86",
+                "bayern_formatted": "FC Bayern 86 : 82 Baskonia Vitoria-Gasteiz",
+                "margin": -4,
+                "total_points": 168,
+                "over_under_line": 167.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3836,11 +3856,11 @@
                     "opponent": 14,
                     "advantage": "Baskonia Vitoria-Gasteiz"
                 },
-                "net_rating_diff": -30.0,
+                "net_rating_diff": -28.9,
                 "home_off_rating": 112.8,
-                "away_off_rating": 117.3,
+                "away_off_rating": 116.8,
                 "home_def_rating": 139.3,
-                "away_def_rating": 113.8
+                "away_def_rating": 114.4
             }
         },
         {
@@ -3857,22 +3877,22 @@
             "opponent": "Basketball L\u00f6wen Braunschweig",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 27.2,
-                "away_win": 72.8,
-                "bayern_win": 72.8,
+                "home_win": 25.6,
+                "away_win": 74.4,
+                "bayern_win": 74.4,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 76,
+                "home": 77,
                 "away": 94,
                 "bayern": 94,
-                "opponent": 76,
-                "formatted": "76 : 94",
-                "bayern_formatted": "FC Bayern 94 : 76 Basketball L\u00f6wen Braunschweig",
-                "margin": -18,
-                "total_points": 170,
-                "over_under_line": 169.5
+                "opponent": 77,
+                "formatted": "77 : 94",
+                "bayern_formatted": "FC Bayern 94 : 77 Basketball L\u00f6wen Braunschweig",
+                "margin": -17,
+                "total_points": 171,
+                "over_under_line": 170.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3885,11 +3905,11 @@
                     "opponent": 14,
                     "advantage": "Basketball L\u00f6wen Braunschweig"
                 },
-                "net_rating_diff": -58.2,
+                "net_rating_diff": -60.4,
                 "home_off_rating": 91.4,
-                "away_off_rating": 114.8,
+                "away_off_rating": 117.1,
                 "home_def_rating": 149.6,
-                "away_def_rating": 114.8
+                "away_def_rating": 114.9
             }
         },
         {
@@ -3906,22 +3926,22 @@
             "opponent": "FC Barcelona",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 79.0,
-                "away_win": 21.0,
-                "bayern_win": 21.0,
+                "home_win": 79.2,
+                "away_win": 20.8,
+                "bayern_win": 20.8,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 81,
+                "home": 82,
                 "away": 73,
                 "bayern": 73,
-                "opponent": 81,
-                "formatted": "81 : 73",
-                "bayern_formatted": "FC Bayern 73 : 81 FC Barcelona",
-                "margin": 8,
-                "total_points": 154,
-                "over_under_line": 153.5
+                "opponent": 82,
+                "formatted": "82 : 73",
+                "bayern_formatted": "FC Bayern 73 : 82 FC Barcelona",
+                "margin": 9,
+                "total_points": 155,
+                "over_under_line": 154.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3934,11 +3954,11 @@
                     "opponent": 14,
                     "advantage": "FC Barcelona"
                 },
-                "net_rating_diff": 1.1,
+                "net_rating_diff": -0.5,
                 "home_off_rating": 122.4,
-                "away_off_rating": 117.6,
+                "away_off_rating": 119.5,
                 "home_def_rating": 116.8,
-                "away_def_rating": 113.1
+                "away_def_rating": 113.4
             }
         },
         {
@@ -3955,22 +3975,22 @@
             "opponent": "Fenerbahce Beko Istanbul",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 48.6,
-                "away_win": 51.4,
-                "bayern_win": 48.6,
-                "tip": "OPPONENT WIN",
+                "home_win": 64.3,
+                "away_win": 35.7,
+                "bayern_win": 64.3,
+                "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 75,
-                "away": 92,
-                "bayern": 75,
-                "opponent": 92,
-                "formatted": "75 : 92",
-                "bayern_formatted": "FC Bayern 75 : 92 Fenerbahce Beko Istanbul",
-                "margin": -17,
-                "total_points": 167,
-                "over_under_line": 166.5
+                "home": 84,
+                "away": 82,
+                "bayern": 84,
+                "opponent": 82,
+                "formatted": "84 : 82",
+                "bayern_formatted": "FC Bayern 84 : 82 Fenerbahce Beko Istanbul",
+                "margin": 2,
+                "total_points": 166,
+                "over_under_line": 165.5
             },
             "actual_score": null,
             "comparison": null,
@@ -3983,10 +4003,10 @@
                     "opponent": 14,
                     "advantage": "Fenerbahce Beko Istanbul"
                 },
-                "net_rating_diff": -33.0,
-                "home_off_rating": 113.2,
+                "net_rating_diff": -32.3,
+                "home_off_rating": 114.6,
                 "away_off_rating": 138.3,
-                "home_def_rating": 113.1,
+                "home_def_rating": 113.7,
                 "away_def_rating": 105.1
             }
         },
@@ -4004,22 +4024,22 @@
             "opponent": "MLP Academics Heidelberg",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 87.3,
-                "away_win": 12.7,
-                "bayern_win": 87.3,
+                "home_win": 95.2,
+                "away_win": 4.8,
+                "bayern_win": 95.2,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 86,
-                "away": 67,
-                "bayern": 86,
-                "opponent": 67,
-                "formatted": "86 : 67",
-                "bayern_formatted": "FC Bayern 86 : 67 MLP Academics Heidelberg",
-                "margin": 19,
-                "total_points": 153,
-                "over_under_line": 152.5
+                "home": 88,
+                "away": 70,
+                "bayern": 88,
+                "opponent": 70,
+                "formatted": "88 : 70",
+                "bayern_formatted": "FC Bayern 88 : 70 MLP Academics Heidelberg",
+                "margin": 18,
+                "total_points": 158,
+                "over_under_line": 157.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4032,10 +4052,10 @@
                     "opponent": 14,
                     "advantage": "MLP Academics Heidelberg"
                 },
-                "net_rating_diff": 7.5,
-                "home_off_rating": 111.3,
+                "net_rating_diff": 14.6,
+                "home_off_rating": 115.5,
                 "away_off_rating": 104.7,
-                "home_def_rating": 116.3,
+                "home_def_rating": 113.4,
                 "away_def_rating": 117.2
             }
         },
@@ -4053,22 +4073,22 @@
             "opponent": "Paris Basketball",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 77.9,
-                "away_win": 22.1,
-                "bayern_win": 22.1,
+                "home_win": 80.2,
+                "away_win": 19.8,
+                "bayern_win": 19.8,
                 "tip": "OPPONENT WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 89,
-                "away": 82,
-                "bayern": 82,
-                "opponent": 89,
-                "formatted": "89 : 82",
-                "bayern_formatted": "FC Bayern 82 : 89 Paris Basketball",
-                "margin": 7,
-                "total_points": 171,
-                "over_under_line": 170.5
+                "home": 83,
+                "away": 79,
+                "bayern": 79,
+                "opponent": 83,
+                "formatted": "83 : 79",
+                "bayern_formatted": "FC Bayern 79 : 83 Paris Basketball",
+                "margin": 4,
+                "total_points": 162,
+                "over_under_line": 161.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4081,11 +4101,11 @@
                     "opponent": 14,
                     "advantage": "Paris Basketball"
                 },
-                "net_rating_diff": 13.9,
+                "net_rating_diff": 8.1,
                 "home_off_rating": 121.2,
-                "away_off_rating": 111.8,
+                "away_off_rating": 115.8,
                 "home_def_rating": 107.2,
-                "away_def_rating": 111.7
+                "away_def_rating": 109.9
             }
         },
         {
@@ -4102,22 +4122,22 @@
             "opponent": "SYNTAINICS MBC",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 30.6,
-                "away_win": 69.4,
-                "bayern_win": 69.4,
+                "home_win": 34.0,
+                "away_win": 66.0,
+                "bayern_win": 66.0,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 73,
+                "home": 78,
                 "away": 93,
                 "bayern": 93,
-                "opponent": 73,
-                "formatted": "73 : 93",
-                "bayern_formatted": "FC Bayern 93 : 73 SYNTAINICS MBC",
-                "margin": -20,
-                "total_points": 166,
-                "over_under_line": 165.5
+                "opponent": 78,
+                "formatted": "78 : 93",
+                "bayern_formatted": "FC Bayern 93 : 78 SYNTAINICS MBC",
+                "margin": -15,
+                "total_points": 171,
+                "over_under_line": 170.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4130,11 +4150,11 @@
                     "opponent": 14,
                     "advantage": "SYNTAINICS MBC"
                 },
-                "net_rating_diff": -27.8,
+                "net_rating_diff": -33.9,
                 "home_off_rating": 98.8,
-                "away_off_rating": 112.0,
+                "away_off_rating": 114.5,
                 "home_def_rating": 129.4,
-                "away_def_rating": 114.9
+                "away_def_rating": 111.2
             }
         },
         {
@@ -4151,20 +4171,20 @@
             "opponent": "SKYLINERS Frankfurt",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 86.8,
-                "away_win": 13.2,
-                "bayern_win": 86.8,
+                "home_win": 88.9,
+                "away_win": 11.1,
+                "bayern_win": 88.9,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 91,
-                "away": 74,
-                "bayern": 91,
-                "opponent": 74,
-                "formatted": "91 : 74",
-                "bayern_formatted": "FC Bayern 91 : 74 SKYLINERS Frankfurt",
-                "margin": 17,
+                "home": 92,
+                "away": 73,
+                "bayern": 92,
+                "opponent": 73,
+                "formatted": "92 : 73",
+                "bayern_formatted": "FC Bayern 92 : 73 SKYLINERS Frankfurt",
+                "margin": 19,
                 "total_points": 165,
                 "over_under_line": 164.5
             },
@@ -4179,10 +4199,10 @@
                     "opponent": 14,
                     "advantage": "SKYLINERS Frankfurt"
                 },
-                "net_rating_diff": 25.5,
-                "home_off_rating": 116.0,
+                "net_rating_diff": 29.2,
+                "home_off_rating": 118.1,
                 "away_off_rating": 96.5,
-                "home_def_rating": 111.7,
+                "home_def_rating": 110.2,
                 "away_def_rating": 117.7
             }
         },
@@ -4200,22 +4220,22 @@
             "opponent": "RASTA Vechta",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 42.9,
-                "away_win": 57.1,
-                "bayern_win": 57.1,
+                "home_win": 32.2,
+                "away_win": 67.8,
+                "bayern_win": 67.8,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 73,
-                "away": 88,
-                "bayern": 88,
-                "opponent": 73,
-                "formatted": "73 : 88",
-                "bayern_formatted": "FC Bayern 88 : 73 RASTA Vechta",
-                "margin": -15,
-                "total_points": 161,
-                "over_under_line": 160.5
+                "home": 76,
+                "away": 90,
+                "bayern": 90,
+                "opponent": 76,
+                "formatted": "76 : 90",
+                "bayern_formatted": "FC Bayern 90 : 76 RASTA Vechta",
+                "margin": -14,
+                "total_points": 166,
+                "over_under_line": 165.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4228,11 +4248,11 @@
                     "opponent": 14,
                     "advantage": "RASTA Vechta"
                 },
-                "net_rating_diff": -20.5,
+                "net_rating_diff": -24.0,
                 "home_off_rating": 104.2,
-                "away_off_rating": 118.2,
+                "away_off_rating": 120.2,
                 "home_def_rating": 116.2,
-                "away_def_rating": 109.6
+                "away_def_rating": 108.1
             }
         },
         {
@@ -4249,22 +4269,22 @@
             "opponent": "BG G\u00f6ttingen",
             "is_bayern_home": true,
             "probabilities": {
-                "home_win": 91.7,
-                "away_win": 8.3,
-                "bayern_win": 91.7,
+                "home_win": 90.7,
+                "away_win": 9.3,
+                "bayern_win": 90.7,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 93,
-                "away": 72,
-                "bayern": 93,
-                "opponent": 72,
-                "formatted": "93 : 72",
-                "bayern_formatted": "FC Bayern 93 : 72 BG G\u00f6ttingen",
-                "margin": 21,
-                "total_points": 165,
-                "over_under_line": 164.5
+                "home": 94,
+                "away": 70,
+                "bayern": 94,
+                "opponent": 70,
+                "formatted": "94 : 70",
+                "bayern_formatted": "FC Bayern 94 : 70 BG G\u00f6ttingen",
+                "margin": 24,
+                "total_points": 164,
+                "over_under_line": 163.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4277,11 +4297,11 @@
                     "opponent": 14,
                     "advantage": "BG G\u00f6ttingen"
                 },
-                "net_rating_diff": 30.0,
-                "home_off_rating": 119.5,
+                "net_rating_diff": 36.0,
+                "home_off_rating": 121.2,
                 "away_off_rating": 110.8,
-                "home_def_rating": 107.3,
-                "away_def_rating": 128.6
+                "home_def_rating": 107.1,
+                "away_def_rating": 132.7
             }
         },
         {
@@ -4298,22 +4318,22 @@
             "opponent": "HAKRO Merlins Crailsheim",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 25.9,
-                "away_win": 74.1,
-                "bayern_win": 74.1,
+                "home_win": 20.0,
+                "away_win": 80.0,
+                "bayern_win": 80.0,
                 "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 84,
-                "away": 98,
-                "bayern": 98,
-                "opponent": 84,
-                "formatted": "84 : 98",
-                "bayern_formatted": "FC Bayern 98 : 84 HAKRO Merlins Crailsheim",
-                "margin": -14,
-                "total_points": 182,
-                "over_under_line": 181.5
+                "home": 74,
+                "away": 93,
+                "bayern": 93,
+                "opponent": 74,
+                "formatted": "74 : 93",
+                "bayern_formatted": "FC Bayern 93 : 74 HAKRO Merlins Crailsheim",
+                "margin": -19,
+                "total_points": 167,
+                "over_under_line": 166.5
             },
             "actual_score": null,
             "comparison": null,
@@ -4326,11 +4346,11 @@
                     "opponent": 14,
                     "advantage": "HAKRO Merlins Crailsheim"
                 },
-                "net_rating_diff": -45.8,
-                "home_off_rating": 95.5,
-                "away_off_rating": 121.2,
-                "home_def_rating": 125.5,
-                "away_def_rating": 105.4
+                "net_rating_diff": -48.5,
+                "home_off_rating": 90.0,
+                "away_off_rating": 122.9,
+                "home_def_rating": 120.1,
+                "away_def_rating": 104.5
             }
         }
     ]
