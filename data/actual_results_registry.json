@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-18T10:26:15.952173",
+    "last_sync": "2026-12-19T09:56:20.205638",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -338,6 +338,18 @@
             "away_team": "Fc Bayern Munich",
             "home_score": 99,
             "away_score": 100,
+            "played": true,
+            "source": "euroleague_api"
+        },
+        "el_2627_rd18": {
+            "match_id": "el_2627_rd18",
+            "competition": "EuroLeague",
+            "round": "EuroLeague Round 18",
+            "date": "2026-12-18",
+            "home_team": "Fc Bayern Munich",
+            "away_team": "Panathinaikos Aktor Athens",
+            "home_score": 70,
+            "away_score": 85,
             "played": true,
             "source": "euroleague_api"
         }
