@@ -1,32 +1,32 @@
 {
     "season": "2026-2027",
-    "generated_date": "2026-12-20",
-    "last_sync_timestamp": "2026-12-20 10:59 CEST",
+    "generated_date": "2026-12-21",
+    "last_sync_timestamp": "2026-12-21 12:39 CEST",
     "total_matches": 76,
     "performance_tracking": {
-        "played_matches": 30,
+        "played_matches": 31,
         "winner_hits": 17,
-        "winner_accuracy": 56.7,
-        "mean_home_error": 12.1,
-        "mean_away_error": 12.9,
-        "mean_spread_error": 15.3,
-        "mean_total_error": 20.8
+        "winner_accuracy": 54.8,
+        "mean_home_error": 12.5,
+        "mean_away_error": 13.4,
+        "mean_spread_error": 16.4,
+        "mean_total_error": 20.3
     },
     "overall": {
-        "wins": 48,
-        "losses": 28,
-        "win_rate": 63.2,
-        "avg_points_scored": 86.8,
-        "avg_points_conceded": 81.3
+        "wins": 50,
+        "losses": 26,
+        "win_rate": 65.8,
+        "avg_points_scored": 87.3,
+        "avg_points_conceded": 80.7
     },
     "competitions": {
         "BBL": {
             "games": 34,
-            "wins": 31,
-            "losses": 3,
-            "win_rate": 91.2,
-            "avg_points": 91.5,
-            "avg_conceded": 75.5,
+            "wins": 33,
+            "losses": 1,
+            "win_rate": 97.1,
+            "avg_points": 92.7,
+            "avg_conceded": 74.2,
             "projected_finish": "1st Seed (Championship Favorite)"
         },
         "EuroLeague": {
@@ -2273,8 +2273,8 @@
             "date": "2026-12-20",
             "month": "2026-12",
             "venue": "Sparkassen-Arena Jena",
-            "status": "UPCOMING (FORECAST)",
-            "is_played": false,
+            "status": "FINAL (PLAYED)",
+            "is_played": true,
             "home_team": "Science City Jena",
             "away_team": "FC Bayern Basketball",
             "opponent": "Science City Jena",
@@ -2297,8 +2297,28 @@
                 "total_points": 157,
                 "over_under_line": 156.5
             },
-            "actual_score": null,
-            "comparison": null,
+            "actual_score": {
+                "home": 65,
+                "away": 97,
+                "bayern": 97,
+                "opponent": 65,
+                "formatted": "65 : 97",
+                "bayern_formatted": "FC Bayern 97 : 65 Science City Jena",
+                "margin": -32,
+                "total_points": 162
+            },
+            "comparison": {
+                "winner_hit": false,
+                "actual_winner": "FC Bayern Basketball",
+                "predicted_winner": "Science City Jena",
+                "diff_home": -23,
+                "diff_away": 28,
+                "abs_diff_home": 23,
+                "abs_diff_away": 28,
+                "diff_margin": -51,
+                "abs_diff_margin": 51,
+                "diff_total": 5
+            },
             "tactical_factors": {
                 "projected_pace": 72.0,
                 "rest_days": {
@@ -2378,22 +2398,22 @@
             "opponent": "Phoenix Hagen",
             "is_bayern_home": false,
             "probabilities": {
-                "home_win": 78.0,
-                "away_win": 22.0,
-                "bayern_win": 22.0,
-                "tip": "OPPONENT WIN",
+                "home_win": 36.7,
+                "away_win": 63.3,
+                "bayern_win": 63.3,
+                "tip": "BAYERN WIN",
                 "confidence": "High"
             },
             "predicted_score": {
-                "home": 99,
-                "away": 74,
-                "bayern": 74,
-                "opponent": 99,
-                "formatted": "99 : 74",
-                "bayern_formatted": "FC Bayern 74 : 99 Phoenix Hagen",
-                "margin": 25,
-                "total_points": 173,
-                "over_under_line": 172.5
+                "home": 77,
+                "away": 85,
+                "bayern": 85,
+                "opponent": 77,
+                "formatted": "77 : 85",
+                "bayern_formatted": "FC Bayern 85 : 77 Phoenix Hagen",
+                "margin": -8,
+                "total_points": 162,
+                "over_under_line": 161.5
             },
             "actual_score": null,
             "comparison": null,
@@ -2406,11 +2426,11 @@
                     "opponent": 4,
                     "advantage": "FC Bayern"
                 },
-                "net_rating_diff": 26.4,
+                "net_rating_diff": -44.4,
                 "home_off_rating": 108.0,
-                "away_off_rating": 95.8,
+                "away_off_rating": 134.7,
                 "home_def_rating": 108.0,
-                "away_def_rating": 122.2
+                "away_def_rating": 90.3
             }
         },
         {

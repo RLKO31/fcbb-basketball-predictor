@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-20T09:59:42.085967",
+    "last_sync": "2026-12-21T11:39:17.771613",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -352,6 +352,19 @@
             "away_score": 85,
             "played": true,
             "source": "euroleague_api"
+        },
+        "bbl_2627_md14": {
+            "match_id": "bbl_2627_md14",
+            "competition": "BBL",
+            "round": "BBL Matchday 12",
+            "date": "2026-12-20",
+            "home_team": "Science City Jena",
+            "away_team": "FC Bayern Basketball",
+            "venue": "Sparkassen-Arena Jena",
+            "home_score": 65,
+            "away_score": 97,
+            "played": true,
+            "source": "easycredit_bbl_web"
         }
     }
 }
