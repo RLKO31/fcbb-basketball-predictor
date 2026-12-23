@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-22T11:14:33.765014",
+    "last_sync": "2026-12-23T11:18:43.411024",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -365,6 +365,18 @@
             "away_score": 97,
             "played": true,
             "source": "easycredit_bbl_web"
+        },
+        "el_2627_rd19": {
+            "match_id": "el_2627_rd19",
+            "competition": "EuroLeague",
+            "round": "EuroLeague Round 19",
+            "date": "2026-12-22",
+            "home_team": "Fc Bayern Munich",
+            "away_team": "Olympiacos Piraeus",
+            "home_score": 71,
+            "away_score": 94,
+            "played": true,
+            "source": "euroleague_api"
         }
     }
 }
