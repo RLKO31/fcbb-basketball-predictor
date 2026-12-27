@@ -1,32 +1,32 @@
 {
     "season": "2026-2027",
-    "generated_date": "2026-12-26",
-    "last_sync_timestamp": "2026-12-26 11:53 CEST",
+    "generated_date": "2026-12-27",
+    "last_sync_timestamp": "2026-12-27 12:01 CEST",
     "total_matches": 76,
     "performance_tracking": {
-        "played_matches": 32,
+        "played_matches": 33,
         "winner_hits": 18,
-        "winner_accuracy": 56.2,
-        "mean_home_error": 12.1,
-        "mean_away_error": 13.2,
-        "mean_spread_error": 16.1,
-        "mean_total_error": 19.9
+        "winner_accuracy": 54.5,
+        "mean_home_error": 12.2,
+        "mean_away_error": 13.0,
+        "mean_spread_error": 15.9,
+        "mean_total_error": 20.0
     },
     "overall": {
-        "wins": 50,
-        "losses": 26,
-        "win_rate": 65.8,
+        "wins": 49,
+        "losses": 27,
+        "win_rate": 64.5,
         "avg_points_scored": 87.8,
-        "avg_points_conceded": 81.2
+        "avg_points_conceded": 81.4
     },
     "competitions": {
         "BBL": {
             "games": 34,
-            "wins": 33,
-            "losses": 1,
-            "win_rate": 97.1,
-            "avg_points": 93.1,
-            "avg_conceded": 75.0,
+            "wins": 32,
+            "losses": 2,
+            "win_rate": 94.1,
+            "avg_points": 93.3,
+            "avg_conceded": 75.4,
             "projected_finish": "1st Seed (Championship Favorite)"
         },
         "EuroLeague": {
@@ -2411,8 +2411,8 @@
             "date": "2026-12-26",
             "month": "2026-12",
             "venue": "Ischelandhalle",
-            "status": "UPCOMING (FORECAST)",
-            "is_played": false,
+            "status": "FINAL (PLAYED)",
+            "is_played": true,
             "home_team": "Phoenix Hagen",
             "away_team": "FC Bayern Basketball",
             "opponent": "Phoenix Hagen",
@@ -2435,8 +2435,28 @@
                 "total_points": 162,
                 "over_under_line": 161.5
             },
-            "actual_score": null,
-            "comparison": null,
+            "actual_score": {
+                "home": 93,
+                "away": 91,
+                "bayern": 91,
+                "opponent": 93,
+                "formatted": "93 : 91",
+                "bayern_formatted": "FC Bayern 91 : 93 Phoenix Hagen",
+                "margin": 2,
+                "total_points": 184
+            },
+            "comparison": {
+                "winner_hit": false,
+                "actual_winner": "Phoenix Hagen",
+                "predicted_winner": "FC Bayern Basketball",
+                "diff_home": 16,
+                "diff_away": 6,
+                "abs_diff_home": 16,
+                "abs_diff_away": 6,
+                "diff_margin": 10,
+                "abs_diff_margin": 10,
+                "diff_total": 22
+            },
             "tactical_factors": {
                 "projected_pace": 72.0,
                 "rest_days": {

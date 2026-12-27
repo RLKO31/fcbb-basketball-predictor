@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-26T10:53:13.827266",
+    "last_sync": "2026-12-27T11:01:30.501788",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -377,6 +377,19 @@
             "away_score": 94,
             "played": true,
             "source": "euroleague_api"
+        },
+        "bbl_2627_md15": {
+            "match_id": "bbl_2627_md15",
+            "competition": "BBL",
+            "round": "BBL Matchday 13",
+            "date": "2026-12-26",
+            "home_team": "Phoenix Hagen",
+            "away_team": "FC Bayern Basketball",
+            "venue": "Ischelandhalle",
+            "home_score": 93,
+            "away_score": 91,
+            "played": true,
+            "source": "easycredit_bbl_web"
         }
     }
 }
