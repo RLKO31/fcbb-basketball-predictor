@@ -1,6 +1,6 @@
 {
     "_description": "Verified registry of actual completed matches for FC Bayern Basketball 2026/2027 season.",
-    "last_sync": "2026-12-30T11:42:29.981958",
+    "last_sync": "2026-12-31T12:03:07.641930",
     "results": {
         "bbl_2627_md1": {
             "match_id": "bbl_2627_md1",
@@ -390,6 +390,18 @@
             "away_score": 91,
             "played": true,
             "source": "easycredit_bbl_web"
+        },
+        "el_2627_rd20": {
+            "match_id": "el_2627_rd20",
+            "competition": "EuroLeague",
+            "round": "EuroLeague Round 20",
+            "date": "2026-12-30",
+            "home_team": "Fc Bayern Munich",
+            "away_team": "Besiktas Fuzul Istanbul",
+            "home_score": 72,
+            "away_score": 74,
+            "played": true,
+            "source": "euroleague_api"
         }
     }
 }
