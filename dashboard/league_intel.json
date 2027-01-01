@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-31 12:03",
+    "generated_at": "2027-01-01 12:25",
     "euroleague_round": 20,
     "standings": {
         "EuroLeague": [
@@ -495,20 +495,20 @@
                 "team_id": "551",
                 "tlc": "HRO",
                 "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/551",
-                "played": 13,
-                "won": 9,
+                "played": 14,
+                "won": 10,
                 "lost": 4,
-                "table_pts": "18:8",
-                "win_pct": "69.2%",
-                "pts_for": 1178,
-                "pts_against": 1070,
-                "diff": 108,
-                "streak": "L1",
+                "table_pts": "20:8",
+                "win_pct": "71.4%",
+                "pts_for": 1275,
+                "pts_against": 1156,
+                "diff": 119,
+                "streak": "W1",
                 "last5_form": [
                     "W",
                     "W",
-                    "L",
                     "W",
+                    "L",
                     "W"
                 ],
                 "is_bayern": false
@@ -591,21 +591,21 @@
                 "team_id": "413",
                 "tlc": "BER",
                 "logo": "https://api.basketball-bundesliga.de/images/teams/logo/2026/413",
-                "played": 14,
+                "played": 15,
                 "won": 8,
-                "lost": 6,
-                "table_pts": "16:12",
-                "win_pct": "57.1%",
-                "pts_for": 1239,
-                "pts_against": 1211,
-                "diff": 28,
-                "streak": "L1",
+                "lost": 7,
+                "table_pts": "16:14",
+                "win_pct": "53.3%",
+                "pts_for": 1325,
+                "pts_against": 1308,
+                "diff": 17,
+                "streak": "L2",
                 "last5_form": [
+                    "L",
                     "W",
                     "W",
                     "L",
-                    "W",
-                    "L"
+                    "W"
                 ],
                 "is_bayern": false
             },
